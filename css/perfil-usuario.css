@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom right, #e8f5e9, #f1efe7);
+  margin: 0;
+  color: #2f3d2b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === CONTENEDOR PRINCIPAL === */
+.profile-container {
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 850px;
+  padding: 2rem;
+  border: 2px solid #b68b40;
+}
+
+/* === ENCABEZADO DEL PERFIL === */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border-bottom: 3px solid #b68b40;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.profile-header img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #3e6e41;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.profile-header h2 {
+  color: #2e5831;
+  font-weight: 600;
+  margin: 0;
+}
+
+.comunidad {
+  color: #3a6b35;
+  margin: 5px 0 0;
+}
+
+/* === INFORMACIÓN === */
+.profile-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: #f9faf7;
+  border: 1px solid #cdd8c6;
+  border-radius: 15px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.info-card:hover {
+  transform: scale(1.02);
+}
+
+.info-title {
+  color: #305530;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.info-value {
+  margin-top: 0.3rem;
+  color: #2e3b2d;
+  font-size: 1rem;
+}
+
+/* === BOTÓN EDITAR === */
+.edit-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: linear-gradient(135deg, #467a4d, #2e5831);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.edit-btn:hover {
+  background: linear-gradient(135deg, #5b945d, #3e6e41);
+  transform: scale(1.05);
+}
+
+/* === BOTÓN GUARDAR === */
+.save-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  background: #b68b40;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #9c7634;
+  transform: scale(1.05);
+}
+
+.btn-volver {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: #b68b40;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-volver:hover {
+  background: #9c7634;
+  transform: scale(1.05);
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}

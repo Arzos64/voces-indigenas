@@ -1,0 +1,158 @@
+:root {
+  --earth-1: #2b6e4a;
+  --earth-2: #6fa87b;
+  --sand: #f3e7cf;
+  --accent: #c26b3e;
+  --sun: #ffd88a;
+}
+
+/* === FONDO NATURAL Y CON VIDA === */
+body {
+  background: radial-gradient(circle at 15% 20%, rgba(47, 111, 74, 0.15) 0%, transparent 45%),
+              radial-gradient(circle at 85% 80%, rgba(194, 107, 62, 0.15) 0%, transparent 45%),
+              linear-gradient(180deg, #faf7f0 0%, #f5ecd9 100%);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #2b2b2b;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+}
+
+/* Textura sutil */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.02) 0,
+    rgba(0, 0, 0, 0.02) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+  pointer-events: none;
+}
+
+/* === TARJETA DE DONACIÓN === */
+.donate-card {
+  border: none;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  max-width: 650px;
+  width: 100%;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 24px rgba(43, 110, 74, 0.15);
+}
+
+/* === FORMULARIO === */
+.form-control {
+  border-radius: 0.6rem;
+  border: 1px solid #d6d6d6;
+  transition: 0.3s ease;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(43, 110, 74, 0.25);
+  border-color: var(--earth-1);
+}
+
+/* === BOTÓN === */
+.btn-donar {
+  background: linear-gradient(90deg, var(--earth-1), var(--accent));
+  border: none;
+  border-radius: 0.6rem;
+  padding: 0.9rem;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-donar:hover {
+  background: linear-gradient(90deg, var(--accent), var(--earth-1));
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(43, 110, 74, 0.2);
+}
+
+/* === TÍTULOS === */
+h3 {
+  color: var(--earth-1);
+  font-weight: 700;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #4b4b4b;
+}
+
+textarea {
+  resize: none;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 992px) {
+  .donate-card {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1.5rem;
+    background: linear-gradient(180deg, #f7f3ea 0%, #efe5d8 100%);
+  }
+
+  .donate-card {
+    border-radius: 1rem;
+    box-shadow: 0 6px 20px rgba(43, 110, 74, 0.12);
+  }
+
+  h3 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-body {
+    padding: 2rem;
+  }
+
+  .btn-donar {
+    font-size: 0.95rem;
+    padding: 0.75rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+}
+
+.btn-back {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  transform: scale(1.05);
+   background: #b68b40;
+  padding: 10px 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+.btn-back:hover {
+  background: #9c7634;
+  transform: scale(1.1);
+}
